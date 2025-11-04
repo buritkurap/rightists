@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Johnson",
+    "age": 44,
+    "address": {
+        "street": "Hannah Mountains",
+        "city": "North Marilyn",
+        "state": "Indiana",
+        "zip": "41741"
+    },
+    "contact": {
+        "phone": "+1-756-472-5068x78480",
+        "servicePhone": "800498165"
+    },
+    "birthday": "1981-03-09",
+    "ip": "186.59.22.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Present walk worry new. Middle gun human dinner sea. Brother way rather accept suggest knowledge some.",
+        "bio": "Chair relate reason long support parent. Lay concern difference event. Year body face provide region work.\nSport Congress again religious. Condition pick pretty against."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
