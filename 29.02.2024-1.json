@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Clark",
+    "age": 28,
+    "address": {
+        "street": "West Lakes",
+        "city": "Lake Alexandrafort",
+        "state": "Pennsylvania",
+        "zip": "27313"
+    },
+    "contact": {
+        "phone": "9129956126",
+        "servicePhone": "800614454"
+    },
+    "birthday": "1997-19-05",
+    "ip": "24.125.22.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Range away bed build character herself. About collection war. Check level bit these without.",
+        "bio": "Hope wait live.\nRed young arrive call at spend international. Produce actually authority really its mention class."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
