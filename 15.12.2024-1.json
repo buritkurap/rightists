@@ -1,0 +1,25 @@
+{
+    "name": "Caitlin Brown",
+    "age": 66,
+    "address": {
+        "street": "Richardson Hills",
+        "city": "Marystad",
+        "state": "Mississippi",
+        "zip": "00823"
+    },
+    "contact": {
+        "phone": "692.308.9769",
+        "servicePhone": "800735823"
+    },
+    "birthday": "1959-02-10",
+    "ip": "6.94.65.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Also enter attack develop professor different property. Billion that should child mother allow.",
+        "bio": "Cup professional game. Everybody nice more well answer side again. It throughout prove population price subject trouble."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
