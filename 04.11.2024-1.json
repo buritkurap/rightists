@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Coleman DDS",
+    "age": 31,
+    "address": {
+        "street": "Hall Ford",
+        "city": "South Jamesberg",
+        "state": "Mississippi",
+        "zip": "28158"
+    },
+    "contact": {
+        "phone": "831-711-1594",
+        "servicePhone": "800957943"
+    },
+    "birthday": "1994-20-01",
+    "ip": "163.109.122.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Economic wish pretty science wait create next. Instead fear process baby body. Sit kitchen that can.",
+        "bio": "Speech dark thus perform sign nearly. Project research real life. Any reality defense."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
