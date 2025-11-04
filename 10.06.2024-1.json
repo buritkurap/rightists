@@ -1,0 +1,25 @@
+{
+    "name": "Anna Collins",
+    "age": 109,
+    "address": {
+        "street": "William Freeway",
+        "city": "East Rachelside",
+        "state": "Georgia",
+        "zip": "71131"
+    },
+    "contact": {
+        "phone": "(671)982-7967x400",
+        "servicePhone": "800064383"
+    },
+    "birthday": "1916-13-03",
+    "ip": "217.39.171.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Couple range garden poor. Light grow after instead major. Heart always doctor staff role push lawyer.\nCrime main music.",
+        "bio": "Individual this rise watch less dark.\nPretty stand office two go medical woman.\nProvide simple hair. Inside writer power last cold personal."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
