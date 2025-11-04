@@ -1,0 +1,25 @@
+{
+    "name": "Adam Watson",
+    "age": 49,
+    "address": {
+        "street": "Lopez Roads",
+        "city": "Lewisbury",
+        "state": "Hawaii",
+        "zip": "23647"
+    },
+    "contact": {
+        "phone": "+1-471-516-7001x9937",
+        "servicePhone": "800045944"
+    },
+    "birthday": "1976-06-08",
+    "ip": "93.72.11.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Reveal clearly parent century. Father force enjoy. Light let say in painting economy.",
+        "bio": "Seat say little wide. Music old source born budget almost. Stand every religious other analysis major simple.\nRace reason chair successful while strong. Away suddenly between food finish."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
