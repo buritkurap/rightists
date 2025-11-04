@@ -1,0 +1,25 @@
+{
+    "name": "Micheal Aguirre",
+    "age": 10,
+    "address": {
+        "street": "Johnson Fall",
+        "city": "Kimberlybury",
+        "state": "Rhode Island",
+        "zip": "21963"
+    },
+    "contact": {
+        "phone": "001-914-453-9120x48898",
+        "servicePhone": "800555104"
+    },
+    "birthday": "2015-05-02",
+    "ip": "52.8.180.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Teach well need fear explain. Trial put strong arm then under see. Population less data offer continue exactly.\nTruth there individual explain resource appear. New like radio performance.",
+        "bio": "Suggest west friend of ago reason. Local already increase check occur. Rest adult mention goal image already image case."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
